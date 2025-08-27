@@ -26,8 +26,8 @@ st.header("Exemple editabile")
 
 # Exemplu 1
 st.subheader("1. ∫₁² x² dx")
-user_ex1 = st.text_input("Răspuns 1:", key="ex1", value="7/3")
-if st.button("Verifică răspuns 1"):
+user_ex1 = st.text_input("Răspuns 1:", key="ex1", value="0")
+if st.button("Verifică răspuns 1", key="btn1"):
     correct1 = (2**3 - 1**3)/3
     try:
         val1 = float(eval(user_ex1))
@@ -40,8 +40,8 @@ if st.button("Verifică răspuns 1"):
 
 # Exemplu 2
 st.subheader("2. ∫₁^e 1/x dx")
-user_ex2 = st.text_input("Răspuns 2:", key="ex2", value="1")
-if st.button("Verifică răspuns 2"):
+user_ex2 = st.text_input("Răspuns 2:", key="ex2", value="0")
+if st.button("Verifică răspuns 2", key="btn2"):
     correct2 = 1
     try:
         val2 = float(eval(user_ex2))
@@ -54,8 +54,8 @@ if st.button("Verifică răspuns 2"):
 
 # Exemplu 3
 st.subheader("3. ∫₁² (x² + e^x) dx")
-user_ex3 = st.text_input("Răspuns 3:", key="ex3", value="7/3 + (exp(2)-exp(1))")
-if st.button("Verifică răspuns 3"):
+user_ex3 = st.text_input("Răspuns 3:", key="ex3", value="0")
+if st.button("Verifică răspuns 3", key="btn3"):
     correct3 = (2**3 - 1**3)/3 + (float(exp(2)) - float(exp(1)))
     try:
         val3 = float(eval(user_ex3.replace("exp","**0+exp")))
